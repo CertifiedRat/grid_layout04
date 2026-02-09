@@ -1,0 +1,25 @@
+img {
+  width: 100%;
+  display: block;
+}
+
+.grid_2col_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.box2 {
+  order: -1;
+}
+
+@media (min-width: 768px) {
+  .grid_2col_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+  }
+  .box2 {
+    order: 2;
+  }
+}
